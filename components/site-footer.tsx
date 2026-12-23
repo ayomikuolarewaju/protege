@@ -9,7 +9,7 @@ export default function SiteFooter() {
   return (
     <footer className="relative overflow-hidden bg-ink text-white">
       <div className="adire h-3" aria-hidden="true" />
-      <div className="container-shell grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1.2fr]">
+      <div className="container-shell grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
           <Link href="/" aria-label="Protege Schools home"><Logo light /></Link>
           <p className="mt-6 max-w-sm leading-7 text-white/65">Growing curious minds, building confident learners, and preparing every child for a bright future.</p>
@@ -20,6 +20,16 @@ export default function SiteFooter() {
             <Link className="block transition hover:text-white" href="/">Home</Link>
             <Link className="block transition hover:text-white" href="/gallery">School gallery</Link>
             <Link className="block transition hover:text-white" href="/contact">Admissions and enquiries</Link>
+            <Link className="block transition hover:text-white" href="/admin">Admin login</Link>
+          </div>
+        </div>
+        <div>
+          <h3 className="font-display text-lg font-semibold">Portal login</h3>
+          <div className="mt-4 space-y-3 text-white/70">
+            <a className="block transition hover:text-white" href="https://sms.protegeschools.com.ng/login?portal=admin" target="_blank" rel="noreferrer">Admin</a>
+            <a className="block transition hover:text-white" href="https://sms.protegeschools.com.ng/login?portal=teacher" target="_blank" rel="noreferrer">Teacher</a>
+            <a className="block transition hover:text-white" href="https://sms.protegeschools.com.ng/login?portal=student" target="_blank" rel="noreferrer">Student</a>
+            <a className="block transition hover:text-white" href="https://sms.protegeschools.com.ng/login?portal=parent" target="_blank" rel="noreferrer">Parent</a>
           </div>
         </div>
         <div>
